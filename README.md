@@ -2,24 +2,13 @@
 
 `@thelatexlab/bibtex-generator` turns DOIs, arXiv IDs, PubMed IDs, PMC IDs and ISBNs into BibTeX (doi2bib, arxiv2bib, pmid2bib in one tool), and converts reference files between BibTeX, RIS, PubMed (.nbib), EndNote (.enw), CSV, Excel and CSL-JSON. It also formats references in APA, MLA, Chicago, Harvard, IEEE, AMA, Vancouver and Nature.
 
-It's the engine behind the free BibTeX and citation tools at [thelatexlab.com](https://thelatexlab.com/tools/), as a Node library and a command-line tool.
+It's the same engine behind the free BibTeX and citation tools at [thelatexlab.com](https://thelatexlab.com/tools/), as a Node library and a command-line tool.
 
-- **Verified records only.** A record is returned only when the identifier parses and its source confirms it. Otherwise you get an error and no record, never a guess.
-- **Your own accounts.** Lookups go straight from your machine to CrossRef, DataCite, arXiv, Europe PMC, Open Library and Google Books. Nothing goes to us. Contact details and keys are yours to set (see [Settings](#settings)).
+- **Verified records only.** A record is returned only when the identifier parses and its source confirms. Otherwise you get an error and no record.
+- **Your own accounts.** Lookups go from your machine to CrossRef, DataCite, arXiv, Europe PMC, Open Library and Google Books. You will have to set Contact details and keys. (see [Settings](#settings)).
 - **BibTeX that compiles.** Special characters, accents, math and protected capitals are escaped for LaTeX, in biblatex or classic BibTeX form.
 
-## Use it online
-
-No install needed: the same engine runs these free tools on thelatexlab.com.
-
-| | |
-|---|---|
-| **Get BibTeX** | [BibTeX generator](https://thelatexlab.com/bibtex-generator/) · [DOI to BibTeX](https://thelatexlab.com/doi-to-bibtex/) · [arXiv to BibTeX](https://thelatexlab.com/arxiv-to-bibtex/) · [PubMed to BibTeX](https://thelatexlab.com/pubmed-to-bibtex/) · [ISBN to BibTeX](https://thelatexlab.com/isbn-to-bibtex/) |
-| **Convert reference files** | [RIS to BibTeX](https://thelatexlab.com/ris-to-bibtex/) · [NBIB to BibTeX](https://thelatexlab.com/nbib-to-bibtex/) · [EndNote to BibTeX](https://thelatexlab.com/endnote-to-bibtex/) · [BibTeX to RIS](https://thelatexlab.com/bibtex-to-ris/) · [BibTeX to Excel](https://thelatexlab.com/bibtex-to-excel/) · [BibTeX to CSV](https://thelatexlab.com/bibtex-to-csv/) · [BibTeX to JSON](https://thelatexlab.com/bibtex-to-json/) · [BibTeX to HTML](https://thelatexlab.com/bibtex-to-html/) |
-| **Citation generators** | [Citation generator](https://thelatexlab.com/citation-generator/) · [APA](https://thelatexlab.com/apa-citation-generator/) · [MLA](https://thelatexlab.com/mla-citation-generator/) · [Chicago](https://thelatexlab.com/chicago-citation-generator/) · [Harvard](https://thelatexlab.com/harvard-citation-generator/) · [IEEE](https://thelatexlab.com/ieee-citation-generator/) · [AMA](https://thelatexlab.com/ama-citation-generator/) · [Vancouver](https://thelatexlab.com/vancouver-citation-generator/) · [APA in-text](https://thelatexlab.com/apa-in-text-citation-generator/) · [MLA in-text](https://thelatexlab.com/mla-in-text-citation-generator/) |
-| **Format from an identifier** | [DOI to APA](https://thelatexlab.com/doi-to-apa/) · [DOI to MLA](https://thelatexlab.com/doi-to-mla/) · [ISBN to APA](https://thelatexlab.com/isbn-to-apa/) · [ISBN to MLA](https://thelatexlab.com/isbn-to-mla/) |
-| **Format BibTeX** | [BibTeX to APA](https://thelatexlab.com/bibtex-to-apa/) · [BibTeX to MLA](https://thelatexlab.com/bibtex-to-mla/) · [BibTeX to Chicago](https://thelatexlab.com/bibtex-to-chicago/) · [BibTeX to Harvard](https://thelatexlab.com/bibtex-to-harvard/) · [BibTeX to IEEE](https://thelatexlab.com/bibtex-to-ieee/) · [BibTeX to AMA](https://thelatexlab.com/bibtex-to-ama/) · [BibTeX to Vancouver](https://thelatexlab.com/bibtex-to-vancouver/) |
-| **In your editor** | [Google Docs citation add-on](https://thelatexlab.com/google-docs-citation-generator/) · [WordPress citation plugin](https://thelatexlab.com/academic-citations-bibliography-wordpress-plugin/) |
+**Use it online:** [BibTeX generator](https://thelatexlab.com/bibtex-generator/) · [DOI to BibTeX](https://thelatexlab.com/doi-to-bibtex/) · [NBIB to BibTeX](https://thelatexlab.com/nbib-to-bibtex/) · [Citation generator](https://thelatexlab.com/citation-generator/) · [all online tools](#use-it-online)
 
 ## Install
 
@@ -89,6 +78,19 @@ What it exports:
 | Keys | `generateCitekey`, `assignCitekeys` |
 
 Records are [CSL-JSON](https://citeproc-js.readthedocs.io/en/latest/csl-json/markup.html), so they also work with Zotero, Pandoc and citeproc-js.
+
+## Use it online
+
+No install needed: the same engine runs these free tools on thelatexlab.com.
+
+| | |
+|---|---|
+| **Get BibTeX** | [BibTeX generator](https://thelatexlab.com/bibtex-generator/) · [DOI to BibTeX](https://thelatexlab.com/doi-to-bibtex/) · [arXiv to BibTeX](https://thelatexlab.com/arxiv-to-bibtex/) · [PubMed to BibTeX](https://thelatexlab.com/pubmed-to-bibtex/) · [ISBN to BibTeX](https://thelatexlab.com/isbn-to-bibtex/) |
+| **Convert reference files** | [RIS to BibTeX](https://thelatexlab.com/ris-to-bibtex/) · [NBIB to BibTeX](https://thelatexlab.com/nbib-to-bibtex/) · [EndNote to BibTeX](https://thelatexlab.com/endnote-to-bibtex/) · [BibTeX to RIS](https://thelatexlab.com/bibtex-to-ris/) · [BibTeX to Excel](https://thelatexlab.com/bibtex-to-excel/) · [BibTeX to CSV](https://thelatexlab.com/bibtex-to-csv/) · [BibTeX to JSON](https://thelatexlab.com/bibtex-to-json/) · [BibTeX to HTML](https://thelatexlab.com/bibtex-to-html/) |
+| **Citation generators** | [Citation generator](https://thelatexlab.com/citation-generator/) · [APA](https://thelatexlab.com/apa-citation-generator/) · [MLA](https://thelatexlab.com/mla-citation-generator/) · [Chicago](https://thelatexlab.com/chicago-citation-generator/) · [Harvard](https://thelatexlab.com/harvard-citation-generator/) · [IEEE](https://thelatexlab.com/ieee-citation-generator/) · [AMA](https://thelatexlab.com/ama-citation-generator/) · [Vancouver](https://thelatexlab.com/vancouver-citation-generator/) · [APA in-text](https://thelatexlab.com/apa-in-text-citation-generator/) · [MLA in-text](https://thelatexlab.com/mla-in-text-citation-generator/) |
+| **Format from an identifier** | [DOI to APA](https://thelatexlab.com/doi-to-apa/) · [DOI to MLA](https://thelatexlab.com/doi-to-mla/) · [ISBN to APA](https://thelatexlab.com/isbn-to-apa/) · [ISBN to MLA](https://thelatexlab.com/isbn-to-mla/) |
+| **Format BibTeX** | [BibTeX to APA](https://thelatexlab.com/bibtex-to-apa/) · [BibTeX to MLA](https://thelatexlab.com/bibtex-to-mla/) · [BibTeX to Chicago](https://thelatexlab.com/bibtex-to-chicago/) · [BibTeX to Harvard](https://thelatexlab.com/bibtex-to-harvard/) · [BibTeX to IEEE](https://thelatexlab.com/bibtex-to-ieee/) · [BibTeX to AMA](https://thelatexlab.com/bibtex-to-ama/) · [BibTeX to Vancouver](https://thelatexlab.com/bibtex-to-vancouver/) |
+| **In your editor** | [Google Docs citation add-on](https://thelatexlab.com/google-docs-citation-generator/) · [WordPress citation plugin](https://thelatexlab.com/academic-citations-bibliography-wordpress-plugin/) |
 
 ## Settings
 

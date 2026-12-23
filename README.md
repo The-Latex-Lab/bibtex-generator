@@ -5,7 +5,7 @@
 It's the same engine behind the free BibTeX and citation tools at [thelatexlab.com](https://thelatexlab.com/tools/), as a Node library and a command-line tool.
 
 - **Verified records only.** A record is returned only when the identifier parses and its source confirms. Otherwise you get an error and no record.
-- **Your own accounts.** Lookups go from your machine to CrossRef, DataCite, arXiv, Europe PMC, Open Library and Google Books. You will have to set Contact details and keys. (see [Settings](#settings)).
+- **Your own accounts.** Lookups go from your machine to CrossRef, DataCite, arXiv, Europe PMC, Open Library and Google Books. You can set your own contact details and keys (see [Settings](#settings)).
 - **BibTeX that compiles.** Special characters, accents, math and protected capitals are escaped for LaTeX, in biblatex or classic BibTeX form.
 
 **Use it online:** [BibTeX generator](https://thelatexlab.com/bibtex-generator/) · [DOI to BibTeX](https://thelatexlab.com/doi-to-bibtex/) · [NBIB to BibTeX](https://thelatexlab.com/nbib-to-bibtex/) · [Citation generator](https://thelatexlab.com/citation-generator/) · [all online tools](#use-it-online)
